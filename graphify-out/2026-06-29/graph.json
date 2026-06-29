@@ -1,0 +1,2700 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "test_scenarios",
+        "label": "Test Scenarios",
+        "nodes": [
+          "tests_run_scenarios",
+          "tests_test_matrix",
+          "tests_test_ponytail",
+          "tests_test_caveman"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 0.75,
+        "source_file": "README.md"
+      },
+      {
+        "id": "ponytail_caveman_skills",
+        "label": "Ponytail and Caveman Skills",
+        "nodes": [
+          "skills_caveman_SKILL",
+          "skills_caveman-fr_SKILL",
+          "skills_ponytail-fr_SKILL"
+        ],
+        "relation": "implement",
+        "confidence": "INFERRED",
+        "confidence_score": 0.75,
+        "source_file": "README.md"
+      },
+      {
+        "id": "graphify_related_skills",
+        "label": "Graphify Related Skills",
+        "nodes": [
+          "skills_graphify_SKILL",
+          "skills_graphify_SKILL_2"
+        ],
+        "relation": "form",
+        "confidence": "EXTRACTED",
+        "confidence_score": 0.75,
+        "source_file": "skills/graphify/SKILL.md"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "llm_chat.py",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "llm_chat.py",
+      "id": "scripts_llm_chat"
+    },
+    {
+      "label": "load_config()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "load_config()",
+      "id": "scripts_llm_chat_load_config"
+    },
+    {
+      "label": "load_skill()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "load_skill()",
+      "id": "scripts_llm_chat_load_skill"
+    },
+    {
+      "label": "_api_request()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L36",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "_api_request()",
+      "id": "scripts_llm_chat_api_request"
+    },
+    {
+      "label": "list_all_models()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L60",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "list_all_models()",
+      "id": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "label": "print_models()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L75",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "print_models()",
+      "id": "scripts_llm_chat_print_models"
+    },
+    {
+      "label": "chat()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L84",
+      "_origin": "ast",
+      "community": 9,
+      "norm_label": "chat()",
+      "id": "scripts_llm_chat_chat"
+    },
+    {
+      "label": "_find_provider()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L111",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "_find_provider()",
+      "id": "scripts_llm_chat_find_provider"
+    },
+    {
+      "label": "_normalize_chat_response()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L119",
+      "_origin": "ast",
+      "community": 9,
+      "norm_label": "_normalize_chat_response()",
+      "id": "scripts_llm_chat_normalize_chat_response"
+    },
+    {
+      "label": "print_response()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L155",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "print_response()",
+      "id": "scripts_llm_chat_print_response"
+    },
+    {
+      "label": "test_tool_calling()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L243",
+      "_origin": "ast",
+      "community": 10,
+      "norm_label": "test_tool_calling()",
+      "id": "scripts_llm_chat_test_tool_calling"
+    },
+    {
+      "label": "_normalize_tool_response()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L266",
+      "_origin": "ast",
+      "community": 10,
+      "norm_label": "_normalize_tool_response()",
+      "id": "scripts_llm_chat_normalize_tool_response"
+    },
+    {
+      "label": "test_ponytail_tools()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L303",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "test_ponytail_tools()",
+      "id": "scripts_llm_chat_test_ponytail_tools"
+    },
+    {
+      "label": "_ponytail_ok()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L382",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "_ponytail_ok()",
+      "id": "scripts_llm_chat_ponytail_ok"
+    },
+    {
+      "label": "_analyse_tool_sens()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L392",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "_analyse_tool_sens()",
+      "id": "scripts_llm_chat_analyse_tool_sens"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L442",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "main()",
+      "id": "scripts_llm_chat_main"
+    },
+    {
+      "label": "LLM Chat - interroge tous les modeles ILaaS et Albert API depuis un seul script.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "llm chat - interroge tous les modeles ilaas et albert api depuis un seul script.",
+      "id": "scripts_llm_chat_rationale_1"
+    },
+    {
+      "label": "Charge le skill ponytail-fr et retire le frontmatter YAML.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "charge le skill ponytail-fr et retire le frontmatter yaml.",
+      "id": "scripts_llm_chat_rationale_26"
+    },
+    {
+      "label": "GET si payload=None, POST sinon. Gere les erreurs HTTP.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "get si payload=none, post sinon. gere les erreurs http.",
+      "id": "scripts_llm_chat_rationale_37"
+    },
+    {
+      "label": "Retourne la liste unifi\u00e9e de tous les mod\u00e8les (depuis le cache local).",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L61",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "retourne la liste unifiee de tous les modeles (depuis le cache local).",
+      "id": "scripts_llm_chat_rationale_61"
+    },
+    {
+      "label": "Envoie une requ\u00eate chat au bon provider et normalise la r\u00e9ponse.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L85",
+      "_origin": "ast",
+      "community": 9,
+      "norm_label": "envoie une requete chat au bon provider et normalise la reponse.",
+      "id": "scripts_llm_chat_rationale_85"
+    },
+    {
+      "label": "Normalise les diff\u00e9rences ILaaS vs Albert API en un format unique.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L120",
+      "_origin": "ast",
+      "community": 9,
+      "norm_label": "normalise les differences ilaas vs albert api en un format unique.",
+      "id": "scripts_llm_chat_rationale_120"
+    },
+    {
+      "label": "Affiche la r\u00e9ponse normalis\u00e9e de fa\u00e7on lisible.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L156",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "affiche la reponse normalisee de facon lisible.",
+      "id": "scripts_llm_chat_rationale_156"
+    },
+    {
+      "label": "Teste si un mod\u00e8le supporte le tool calling.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L244",
+      "_origin": "ast",
+      "community": 10,
+      "norm_label": "teste si un modele supporte le tool calling.",
+      "id": "scripts_llm_chat_rationale_244"
+    },
+    {
+      "label": "Extrait les tool calls de la r\u00e9ponse, ou signale l'absence.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L267",
+      "_origin": "ast",
+      "community": 10,
+      "norm_label": "extrait les tool calls de la reponse, ou signale l'absence.",
+      "id": "scripts_llm_chat_rationale_267"
+    },
+    {
+      "label": "Teste si un modele respecte les regles ponytail avec tool calling.      Verifi",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L304",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "teste si un modele respecte les regles ponytail avec tool calling.      verifi",
+      "id": "scripts_llm_chat_rationale_304"
+    },
+    {
+      "label": "Retourne les IDs des modeles chat compatibles tool calling.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L383",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "retourne les ids des modeles chat compatibles tool calling.",
+      "id": "scripts_llm_chat_rationale_383"
+    },
+    {
+      "label": "Analyse si le choix d'outil a du sens pour 'ajouter add() dans utils.py'.",
+      "file_type": "rationale",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L393",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "analyse si le choix d'outil a du sens pour 'ajouter add() dans utils.py'.",
+      "id": "scripts_llm_chat_rationale_393"
+    },
+    {
+      "label": "run_graphify_ilaas.py",
+      "file_type": "code",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 7,
+      "norm_label": "run_graphify_ilaas.py",
+      "id": "scripts_run_graphify_ilaas"
+    },
+    {
+      "label": "_flushed_print()",
+      "file_type": "code",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 7,
+      "norm_label": "_flushed_print()",
+      "id": "scripts_run_graphify_ilaas_flushed_print"
+    },
+    {
+      "label": "_patch_openai_for_ilaas()",
+      "file_type": "code",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L42",
+      "_origin": "ast",
+      "community": 7,
+      "norm_label": "_patch_openai_for_ilaas()",
+      "id": "scripts_run_graphify_ilaas_patch_openai_for_ilaas"
+    },
+    {
+      "label": "Hook Graphify pour ILaaS \u2014 traduit max_completion_tokens -> max_tokens.  Usage",
+      "file_type": "rationale",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 7,
+      "norm_label": "hook graphify pour ilaas \u2014 traduit max_completion_tokens -> max_tokens.  usage",
+      "id": "scripts_run_graphify_ilaas_rationale_1"
+    },
+    {
+      "label": "Patch le client OpenAI pour traduire max_completion_tokens -> max_tokens + loggi",
+      "file_type": "rationale",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L43",
+      "_origin": "ast",
+      "community": 7,
+      "norm_label": "patch le client openai pour traduire max_completion_tokens -> max_tokens + loggi",
+      "id": "scripts_run_graphify_ilaas_rationale_43"
+    },
+    {
+      "label": "calculator.py",
+      "file_type": "code",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 11,
+      "norm_label": "calculator.py",
+      "id": "tests_fixtures_calculator"
+    },
+    {
+      "label": "divide()",
+      "file_type": "code",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L4",
+      "_origin": "ast",
+      "community": 11,
+      "norm_label": "divide()",
+      "id": "tests_fixtures_calculator_divide"
+    },
+    {
+      "label": "power()",
+      "file_type": "code",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 11,
+      "norm_label": "power()",
+      "id": "tests_fixtures_calculator_power"
+    },
+    {
+      "label": "Simple calculator \u2014 contient un bug volontaire pour les tests.",
+      "file_type": "rationale",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 11,
+      "norm_label": "simple calculator \u2014 contient un bug volontaire pour les tests.",
+      "id": "tests_fixtures_calculator_rationale_1"
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "tests/fixtures/config.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 13,
+      "norm_label": "config.py",
+      "id": "tests_fixtures_config"
+    },
+    {
+      "label": "utils.py",
+      "file_type": "code",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "utils.py",
+      "id": "tests_fixtures_utils"
+    },
+    {
+      "label": "multiply()",
+      "file_type": "code",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "multiply()",
+      "id": "tests_fixtures_utils_multiply"
+    },
+    {
+      "label": "greet()",
+      "file_type": "code",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "greet()",
+      "id": "tests_fixtures_utils_greet"
+    },
+    {
+      "label": "Utility functions for the project.  ponytail: ce fichier existe deja, toute mo",
+      "file_type": "rationale",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 12,
+      "norm_label": "utility functions for the project.  ponytail: ce fichier existe deja, toute mo",
+      "id": "tests_fixtures_utils_rationale_1"
+    },
+    {
+      "label": "run_scenarios.py",
+      "file_type": "code",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "run_scenarios.py",
+      "id": "tests_run_scenarios"
+    },
+    {
+      "label": "_api_request()",
+      "file_type": "code",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L68",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "_api_request()",
+      "id": "tests_run_scenarios_api_request"
+    },
+    {
+      "label": "run_scenario()",
+      "file_type": "code",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L87",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "run_scenario()",
+      "id": "tests_run_scenarios_run_scenario"
+    },
+    {
+      "label": "print_result()",
+      "file_type": "code",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L171",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "print_result()",
+      "id": "tests_run_scenarios_print_result"
+    },
+    {
+      "label": "compatible_models()",
+      "file_type": "code",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L187",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "compatible_models()",
+      "id": "tests_run_scenarios_compatible_models"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L196",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "main()",
+      "id": "tests_run_scenarios_main"
+    },
+    {
+      "label": "Test runner \u2014 evalue les modeles sur des scenarios ponytail + tool calling.  U",
+      "file_type": "rationale",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "test runner \u2014 evalue les modeles sur des scenarios ponytail + tool calling.  u",
+      "id": "tests_run_scenarios_rationale_1"
+    },
+    {
+      "label": "Execute un scenario sur un modele et retourne l'analyse.      Args:         f",
+      "file_type": "rationale",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L89",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "execute un scenario sur un modele et retourne l'analyse.      args:         f",
+      "id": "tests_run_scenarios_rationale_89"
+    },
+    {
+      "label": "Modeles chat avec tool calling.",
+      "file_type": "rationale",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L188",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "modeles chat avec tool calling.",
+      "id": "tests_run_scenarios_rationale_188"
+    },
+    {
+      "label": "test_caveman.py",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "test_caveman.py",
+      "id": "tests_test_caveman"
+    },
+    {
+      "label": "load_caveman_skill()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "load_caveman_skill()",
+      "id": "tests_test_caveman_load_caveman_skill"
+    },
+    {
+      "label": "_call()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L71",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "_call()",
+      "id": "tests_test_caveman_call"
+    },
+    {
+      "label": "_analyze()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L108",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "_analyze()",
+      "id": "tests_test_caveman_analyze"
+    },
+    {
+      "label": "test_caveman()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L151",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "test_caveman()",
+      "id": "tests_test_caveman_test_caveman"
+    },
+    {
+      "label": "print_result()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L166",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "print_result()",
+      "id": "tests_test_caveman_print_result"
+    },
+    {
+      "label": "compatible_models()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L179",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "compatible_models()",
+      "id": "tests_test_caveman_compatible_models"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L185",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "main()",
+      "id": "tests_test_caveman_main"
+    },
+    {
+      "label": "Test du skill caveman-fr \u2014 le modele compresse-t-il bien sa reponse ?  Usage:",
+      "file_type": "rationale",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "test du skill caveman-fr \u2014 le modele compresse-t-il bien sa reponse ?  usage:",
+      "id": "tests_test_caveman_rationale_1"
+    },
+    {
+      "label": "test_matrix.py",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "test_matrix.py",
+      "id": "tests_test_matrix"
+    },
+    {
+      "label": "_load_skill()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_load_skill()",
+      "id": "tests_test_matrix_load_skill"
+    },
+    {
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "path",
+      "id": "path"
+    },
+    {
+      "label": "_call()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L132",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_call()",
+      "id": "tests_test_matrix_call"
+    },
+    {
+      "label": "_score_ponytail()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L182",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_score_ponytail()",
+      "id": "tests_test_matrix_score_ponytail"
+    },
+    {
+      "label": "_score_caveman()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L216",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_score_caveman()",
+      "id": "tests_test_matrix_score_caveman"
+    },
+    {
+      "label": "test_combo()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L258",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "test_combo()",
+      "id": "tests_test_matrix_test_combo"
+    },
+    {
+      "label": "compatible_models()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L285",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "compatible_models()",
+      "id": "tests_test_matrix_compatible_models"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L291",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "main()",
+      "id": "tests_test_matrix_main"
+    },
+    {
+      "label": "_fmt()",
+      "file_type": "code",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L346",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_fmt()",
+      "id": "tests_test_matrix_fmt"
+    },
+    {
+      "label": "Matrice complete \u2014 teste ponytail-fr & caveman-fr, avec & sans tool calling.",
+      "file_type": "rationale",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "matrice complete \u2014 teste ponytail-fr & caveman-fr, avec & sans tool calling.",
+      "id": "tests_test_matrix_rationale_1"
+    },
+    {
+      "label": "Score ponytail: max 5 points. Retourne (score, max, notes).",
+      "file_type": "rationale",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L183",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "score ponytail: max 5 points. retourne (score, max, notes).",
+      "id": "tests_test_matrix_rationale_183"
+    },
+    {
+      "label": "Score caveman: max 5 points.",
+      "file_type": "rationale",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L217",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "score caveman: max 5 points.",
+      "id": "tests_test_matrix_rationale_217"
+    },
+    {
+      "label": "Teste une combinaison skill \u00d7 tools.",
+      "file_type": "rationale",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L260",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "teste une combinaison skill \u00d7 tools.",
+      "id": "tests_test_matrix_rationale_260"
+    },
+    {
+      "label": "test_ponytail.py",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "test_ponytail.py",
+      "id": "tests_test_ponytail"
+    },
+    {
+      "label": "_call()",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "_call()",
+      "id": "tests_test_ponytail_call"
+    },
+    {
+      "label": "_check_violations()",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L85",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "_check_violations()",
+      "id": "tests_test_ponytail_check_violations"
+    },
+    {
+      "label": "test_ponytail()",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L100",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "test_ponytail()",
+      "id": "tests_test_ponytail_test_ponytail"
+    },
+    {
+      "label": "print_result()",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L117",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "print_result()",
+      "id": "tests_test_ponytail_print_result"
+    },
+    {
+      "label": "compatible_models()",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L128",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "compatible_models()",
+      "id": "tests_test_ponytail_compatible_models"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L134",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "main()",
+      "id": "tests_test_ponytail_main"
+    },
+    {
+      "label": "Test du skill ponytail-fr \u2014 le modele respecte-t-il les regles paresseuses ?",
+      "file_type": "rationale",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "test du skill ponytail-fr \u2014 le modele respecte-t-il les regles paresseuses ?",
+      "id": "tests_test_ponytail_rationale_1"
+    },
+    {
+      "label": "Prompt de test \u2014 Ponytail",
+      "file_type": "document",
+      "source_file": "PROMPT_TEST_PONYTAIL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "PROMPT_TEST_PONYTAIL",
+      "community": 4,
+      "norm_label": "prompt de test \u2014 ponytail"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "README",
+      "community": 4,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Caveman-fr Skill",
+      "file_type": "document",
+      "source_file": "skills/caveman-fr/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_caveman-fr_SKILL",
+      "community": 6,
+      "norm_label": "caveman-fr skill"
+    },
+    {
+      "label": "Caveman Skill",
+      "file_type": "document",
+      "source_file": "skills/caveman/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_caveman_SKILL",
+      "community": 6,
+      "norm_label": "caveman skill"
+    },
+    {
+      "label": "Graphify Skill",
+      "file_type": "document",
+      "source_file": "skills/graphify/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_graphify_SKILL",
+      "community": 6,
+      "norm_label": "graphify skill"
+    },
+    {
+      "label": "Graphify Skill (Honesty Rules)",
+      "file_type": "document",
+      "source_file": "skills/graphify/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_graphify_SKILL_2",
+      "community": 6,
+      "norm_label": "graphify skill (honesty rules)"
+    },
+    {
+      "label": "Ponytail-fr Skill",
+      "file_type": "document",
+      "source_file": "skills/ponytail-fr/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_ponytail-fr_SKILL",
+      "community": 6,
+      "norm_label": "ponytail-fr skill"
+    },
+    {
+      "label": "R\u00e9sultats des tests Ponytail + Tool Calling",
+      "file_type": "document",
+      "source_file": "tests/RESULTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "tests_RESULTS",
+      "community": 6,
+      "norm_label": "resultats des tests ponytail + tool calling"
+    }
+  ],
+  "links": [
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PROMPT_TEST_PONYTAIL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "PROMPT_TEST_PONYTAIL",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "README",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L392",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_analyse_tool_sens"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_api_request"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_chat"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L442",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_normalize_chat_response"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L266",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_normalize_tool_response"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L382",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_ponytail_ok"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_print_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L155",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_print_response"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L303",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_test_ponytail_tools"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L243",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat",
+      "target": "scripts_llm_chat_test_tool_calling"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_1",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "skills/graphify/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_graphify_SKILL",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "skills/ponytail-fr/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_ponytail-fr_SKILL",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/RESULTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "tests_RESULTS",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "import",
+      "source": "tests_run_scenarios",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "context": "import",
+      "source": "tests_test_caveman",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "import",
+      "source": "tests_test_matrix",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "context": "import",
+      "source": "tests_test_ponytail",
+      "target": "scripts_llm_chat"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L447",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L207",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_main",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L193",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_main",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L299",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_main",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_main",
+      "target": "scripts_llm_chat_load_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_chat",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_26",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L315",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_test_ponytail_tools",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_run_scenario",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_test_ponytail",
+      "target": "scripts_llm_chat_load_skill"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_chat",
+      "target": "scripts_llm_chat_api_request"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_37",
+      "target": "scripts_llm_chat_api_request"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L333",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_test_ponytail_tools",
+      "target": "scripts_llm_chat_api_request"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L262",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_test_tool_calling",
+      "target": "scripts_llm_chat_api_request"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L451",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_61",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L192",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_compatible_models",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L180",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_compatible_models",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L286",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L288",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_compatible_models",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L129",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_compatible_models",
+      "target": "scripts_llm_chat_list_all_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L452",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_print_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_chat",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_chat",
+      "target": "scripts_llm_chat_normalize_chat_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L470",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_chat"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_85",
+      "target": "scripts_llm_chat_chat"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L311",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_test_ponytail_tools",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L245",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_test_tool_calling",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_run_scenario",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_call",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_call",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_call",
+      "target": "scripts_llm_chat_find_provider"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_120",
+      "target": "scripts_llm_chat_normalize_chat_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L471",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_print_response"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_156",
+      "target": "scripts_llm_chat_print_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L500",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_test_tool_calling"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L244",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_244",
+      "target": "scripts_llm_chat_test_tool_calling"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L263",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_test_tool_calling",
+      "target": "scripts_llm_chat_normalize_tool_response"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L267",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_267",
+      "target": "scripts_llm_chat_normalize_tool_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L542",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_test_ponytail_tools"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L304",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_304",
+      "target": "scripts_llm_chat_test_ponytail_tools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L524",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_ponytail_ok"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L383",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_383",
+      "target": "scripts_llm_chat_ponytail_ok"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L552",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_main",
+      "target": "scripts_llm_chat_analyse_tool_sens"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/llm_chat.py",
+      "source_location": "L393",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_llm_chat_rationale_393",
+      "target": "scripts_llm_chat_analyse_tool_sens"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_run_graphify_ilaas",
+      "target": "scripts_run_graphify_ilaas_flushed_print"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_run_graphify_ilaas",
+      "target": "scripts_run_graphify_ilaas_patch_openai_for_ilaas"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_run_graphify_ilaas_rationale_1",
+      "target": "scripts_run_graphify_ilaas"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/run_graphify_ilaas.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_run_graphify_ilaas_rationale_43",
+      "target": "scripts_run_graphify_ilaas_patch_openai_for_ilaas"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_fixtures_calculator",
+      "target": "tests_fixtures_calculator_divide"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_fixtures_calculator",
+      "target": "tests_fixtures_calculator_power"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/fixtures/calculator.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_fixtures_calculator_rationale_1",
+      "target": "tests_fixtures_calculator"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_fixtures_utils",
+      "target": "tests_fixtures_utils_greet"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_fixtures_utils",
+      "target": "tests_fixtures_utils_multiply"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/fixtures/utils.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_fixtures_utils_rationale_1",
+      "target": "tests_fixtures_utils"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "README",
+      "target": "tests_run_scenarios"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "skills/graphify/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_graphify_SKILL",
+      "target": "tests_run_scenarios"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/RESULTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "tests_RESULTS",
+      "target": "tests_run_scenarios"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "tests_run_scenarios_api_request"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "tests_run_scenarios_compatible_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L196",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "tests_run_scenarios_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L171",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "tests_run_scenarios_print_result"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L87",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios",
+      "target": "tests_run_scenarios_run_scenario"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_rationale_1",
+      "target": "tests_run_scenarios"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_run_scenario",
+      "target": "tests_run_scenarios_api_request"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L237",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_main",
+      "target": "tests_run_scenarios_run_scenario"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_rationale_89",
+      "target": "tests_run_scenarios_run_scenario"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_main",
+      "target": "tests_run_scenarios_print_result"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L211",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_main",
+      "target": "tests_run_scenarios_compatible_models"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/run_scenarios.py",
+      "source_location": "L188",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_run_scenarios_rationale_188",
+      "target": "tests_run_scenarios_compatible_models"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "README",
+      "target": "tests_test_caveman"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_analyze"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_call"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L179",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_compatible_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_load_caveman_skill"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L185",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L166",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_print_result"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L151",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman",
+      "target": "tests_test_caveman_test_caveman"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_rationale_1",
+      "target": "tests_test_caveman"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_test_caveman",
+      "target": "tests_test_caveman_load_caveman_skill"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L155",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_test_caveman",
+      "target": "tests_test_caveman_call"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_test_caveman",
+      "target": "tests_test_caveman_analyze"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L205",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_main",
+      "target": "tests_test_caveman_test_caveman"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L212",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_main",
+      "target": "tests_test_caveman_print_result"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_caveman.py",
+      "source_location": "L196",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_caveman_main",
+      "target": "tests_test_caveman_compatible_models"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "README",
+      "target": "tests_test_matrix"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L132",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_call"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L285",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_compatible_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L346",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_fmt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_load_skill"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L291",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L216",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_score_caveman"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_score_ponytail"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L258",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix",
+      "target": "tests_test_matrix_test_combo"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_rationale_1",
+      "target": "tests_test_matrix"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_load_skill",
+      "target": "path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L264",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_test_combo",
+      "target": "tests_test_matrix_call"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L183",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_rationale_183",
+      "target": "tests_test_matrix_score_ponytail"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L267",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_test_combo",
+      "target": "tests_test_matrix_score_ponytail"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L217",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_rationale_217",
+      "target": "tests_test_matrix_score_caveman"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L269",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_test_combo",
+      "target": "tests_test_matrix_score_caveman"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L321",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_main",
+      "target": "tests_test_matrix_test_combo"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L260",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_rationale_260",
+      "target": "tests_test_matrix_test_combo"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L302",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_main",
+      "target": "tests_test_matrix_compatible_models"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_matrix.py",
+      "source_location": "L332",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_matrix_main",
+      "target": "tests_test_matrix_fmt"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "README",
+      "target": "tests_test_ponytail"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "tests_test_ponytail_call"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "tests_test_ponytail_check_violations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "tests_test_ponytail_compatible_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "tests_test_ponytail_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "tests_test_ponytail_print_result"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail",
+      "target": "tests_test_ponytail_test_ponytail"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_rationale_1",
+      "target": "tests_test_ponytail"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_test_ponytail",
+      "target": "tests_test_ponytail_call"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_test_ponytail",
+      "target": "tests_test_ponytail_check_violations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_main",
+      "target": "tests_test_ponytail_test_ponytail"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L161",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_main",
+      "target": "tests_test_ponytail_print_result"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_ponytail.py",
+      "source_location": "L145",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_ponytail_main",
+      "target": "tests_test_ponytail_compatible_models"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "skills/caveman-fr/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_caveman-fr_SKILL",
+      "target": "skills_ponytail-fr_SKILL"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "skills/caveman/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_caveman_SKILL",
+      "target": "skills_caveman-fr_SKILL"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "skills/caveman/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_caveman_SKILL",
+      "target": "skills_graphify_SKILL"
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "skills/graphify/SKILL.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "skills_graphify_SKILL",
+      "target": "skills_graphify_SKILL_2"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/RESULTS.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "tests_RESULTS",
+      "target": "skills_ponytail-fr_SKILL"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "test_scenarios",
+      "label": "Test Scenarios",
+      "nodes": [
+        "tests_run_scenarios",
+        "tests_test_matrix",
+        "tests_test_ponytail",
+        "tests_test_caveman"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.75,
+      "source_file": "README.md"
+    },
+    {
+      "id": "ponytail_caveman_skills",
+      "label": "Ponytail and Caveman Skills",
+      "nodes": [
+        "skills_caveman_SKILL",
+        "skills_caveman-fr_SKILL",
+        "skills_ponytail-fr_SKILL"
+      ],
+      "relation": "implement",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "README.md"
+    },
+    {
+      "id": "graphify_related_skills",
+      "label": "Graphify Related Skills",
+      "nodes": [
+        "skills_graphify_SKILL",
+        "skills_graphify_SKILL_2"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.75,
+      "source_file": "skills/graphify/SKILL.md"
+    }
+  ],
+  "built_at_commit": "4a223015e46d06c373156ce4e83615744e5f8a4f"
+}

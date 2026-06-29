@@ -1,0 +1,251 @@
+{
+  "communities": {
+    "0": [
+      "path",
+      "scripts_llm_chat_load_config",
+      "tests_test_matrix",
+      "tests_test_matrix_call",
+      "tests_test_matrix_compatible_models",
+      "tests_test_matrix_fmt",
+      "tests_test_matrix_load_skill",
+      "tests_test_matrix_main",
+      "tests_test_matrix_rationale_1",
+      "tests_test_matrix_rationale_183",
+      "tests_test_matrix_rationale_217",
+      "tests_test_matrix_rationale_260",
+      "tests_test_matrix_score_caveman",
+      "tests_test_matrix_score_ponytail",
+      "tests_test_matrix_test_combo"
+    ],
+    "1": [
+      "scripts_llm_chat_list_all_models",
+      "scripts_llm_chat_rationale_61",
+      "tests_run_scenarios",
+      "tests_run_scenarios_api_request",
+      "tests_run_scenarios_compatible_models",
+      "tests_run_scenarios_main",
+      "tests_run_scenarios_print_result",
+      "tests_run_scenarios_rationale_1",
+      "tests_run_scenarios_rationale_188",
+      "tests_run_scenarios_rationale_89",
+      "tests_run_scenarios_run_scenario"
+    ],
+    "2": [
+      "scripts_llm_chat_find_provider",
+      "tests_test_caveman",
+      "tests_test_caveman_analyze",
+      "tests_test_caveman_call",
+      "tests_test_caveman_compatible_models",
+      "tests_test_caveman_load_caveman_skill",
+      "tests_test_caveman_main",
+      "tests_test_caveman_print_result",
+      "tests_test_caveman_rationale_1",
+      "tests_test_caveman_test_caveman"
+    ],
+    "3": [
+      "scripts_llm_chat_load_skill",
+      "scripts_llm_chat_rationale_26",
+      "tests_test_ponytail",
+      "tests_test_ponytail_call",
+      "tests_test_ponytail_check_violations",
+      "tests_test_ponytail_compatible_models",
+      "tests_test_ponytail_main",
+      "tests_test_ponytail_print_result",
+      "tests_test_ponytail_rationale_1",
+      "tests_test_ponytail_test_ponytail"
+    ],
+    "4": [
+      "PROMPT_TEST_PONYTAIL",
+      "README",
+      "scripts_llm_chat",
+      "scripts_llm_chat_print_response",
+      "scripts_llm_chat_rationale_1",
+      "scripts_llm_chat_rationale_156"
+    ],
+    "5": [
+      "scripts_llm_chat_analyse_tool_sens",
+      "scripts_llm_chat_main",
+      "scripts_llm_chat_ponytail_ok",
+      "scripts_llm_chat_print_models",
+      "scripts_llm_chat_rationale_383",
+      "scripts_llm_chat_rationale_393"
+    ],
+    "6": [
+      "skills_caveman-fr_SKILL",
+      "skills_caveman_SKILL",
+      "skills_graphify_SKILL",
+      "skills_graphify_SKILL_2",
+      "skills_ponytail-fr_SKILL",
+      "tests_RESULTS"
+    ],
+    "7": [
+      "scripts_run_graphify_ilaas",
+      "scripts_run_graphify_ilaas_flushed_print",
+      "scripts_run_graphify_ilaas_patch_openai_for_ilaas",
+      "scripts_run_graphify_ilaas_rationale_1",
+      "scripts_run_graphify_ilaas_rationale_43"
+    ],
+    "8": [
+      "scripts_llm_chat_api_request",
+      "scripts_llm_chat_rationale_304",
+      "scripts_llm_chat_rationale_37",
+      "scripts_llm_chat_test_ponytail_tools"
+    ],
+    "9": [
+      "scripts_llm_chat_chat",
+      "scripts_llm_chat_normalize_chat_response",
+      "scripts_llm_chat_rationale_120",
+      "scripts_llm_chat_rationale_85"
+    ],
+    "10": [
+      "scripts_llm_chat_normalize_tool_response",
+      "scripts_llm_chat_rationale_244",
+      "scripts_llm_chat_rationale_267",
+      "scripts_llm_chat_test_tool_calling"
+    ],
+    "11": [
+      "tests_fixtures_calculator",
+      "tests_fixtures_calculator_divide",
+      "tests_fixtures_calculator_power",
+      "tests_fixtures_calculator_rationale_1"
+    ],
+    "12": [
+      "tests_fixtures_utils",
+      "tests_fixtures_utils_greet",
+      "tests_fixtures_utils_multiply",
+      "tests_fixtures_utils_rationale_1"
+    ],
+    "13": [
+      "tests_fixtures_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2,
+    "1": 0.2727272727272727,
+    "2": 0.35555555555555557,
+    "3": 0.3333333333333333,
+    "4": 0.3333333333333333,
+    "5": 0.3333333333333333,
+    "6": 0.3333333333333333,
+    "7": 0.4,
+    "8": 0.5,
+    "9": 0.5,
+    "10": 0.5,
+    "11": 0.5,
+    "12": 0.5,
+    "13": 1.0
+  },
+  "gods": [
+    {
+      "id": "scripts_llm_chat_find_provider",
+      "label": "_find_provider()",
+      "degree": 12
+    },
+    {
+      "id": "scripts_llm_chat_list_all_models",
+      "label": "list_all_models()",
+      "degree": 11
+    },
+    {
+      "id": "scripts_llm_chat_load_config",
+      "label": "load_config()",
+      "degree": 10
+    },
+    {
+      "id": "scripts_llm_chat_main",
+      "label": "main()",
+      "degree": 10
+    },
+    {
+      "id": "scripts_llm_chat_load_skill",
+      "label": "load_skill()",
+      "degree": 8
+    },
+    {
+      "id": "scripts_llm_chat_chat",
+      "label": "chat()",
+      "degree": 7
+    },
+    {
+      "id": "scripts_llm_chat_test_tool_calling",
+      "label": "test_tool_calling()",
+      "degree": 6
+    },
+    {
+      "id": "scripts_llm_chat_test_ponytail_tools",
+      "label": "test_ponytail_tools()",
+      "degree": 6
+    },
+    {
+      "id": "tests_run_scenarios_run_scenario",
+      "label": "run_scenario()",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_matrix_test_combo",
+      "label": "test_combo()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "main()",
+      "target": "load_config()",
+      "source_files": [
+        "tests/run_scenarios.py",
+        "scripts/llm_chat.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "main()",
+      "target": "load_config()",
+      "source_files": [
+        "tests/test_caveman.py",
+        "scripts/llm_chat.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "main()",
+      "target": "load_config()",
+      "source_files": [
+        "tests/test_ponytail.py",
+        "scripts/llm_chat.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "run_scenario()",
+      "target": "load_skill()",
+      "source_files": [
+        "tests/run_scenarios.py",
+        "scripts/llm_chat.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "compatible_models()",
+      "target": "list_all_models()",
+      "source_files": [
+        "tests/test_caveman.py",
+        "scripts/llm_chat.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

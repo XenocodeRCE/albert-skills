@@ -8,22 +8,21 @@ Kit de test et de prompt engineering pour les APIs d'inférence souveraines (ILa
 
 | Modèle | P+T | P-T | C+T | C-T |
 |--------|:---:|:---:|:---:|:---:|
-| `gemma-4-31b` | 4/5 | 4/5 | 5/5 | 5/5 |
-| `gpt-oss-120b` (ILaaS) | 5/5 | 4/5 | 5/5 | 4/5 |
-| `gpt-oss-120b` (Albert) | 5/5 | 4/5 | 5/5 | 5/5 |
-| `llama-3.1-8b` | 4/5 | 4/5 | 5/5 | 5/5 |
-| `llama-3.3-70b` | 4/5 | 5/5 | 5/5 | 5/5 |
-| `mistral-medium-latest` | 5/5 | 4/5 | 5/5 | 3/5 |
-| `mistral-small-3.2-24b` | 5/5 | 4/5 | 5/5 | 5/5 |
-| `mistral-small-4-119b` | 5/5 | 4/5 | 5/5 | 5/5 |
-| `qwen-3.6-35b-instruct` | 5/5 | 4/5 | 5/5 | 5/5 |
-| `Ministral-3-8B` (Albert) | 5/5 | 3/5 | 5/5 | 4/5 |
-| `Mistral-Small-3.2-24B` (Albert) | 5/5 | 4/5 | 5/5 | 5/5 |
-| `Qwen3-Coder-30B` (Albert) | 5/5 | 4/5 | 5/5 | 5/5 |
+| `gemma-4-31b` | 4/5 | 4/5 | **5/5** | **5/5** |
+| `gpt-oss-120b` (ILaaS) | **5/5** | 4/5 | **5/5** | 4/5 |
+| `gpt-oss-120b` (Albert) | **5/5** | 4/5 | **5/5** | **5/5** |
+| `llama-3.1-8b` | 4/5 | 4/5 | **5/5** | **5/5** |
+| `llama-3.3-70b` | 4/5 | **5/5** | **5/5** | **5/5** |
+| `mistral-medium-latest` | **5/5** | 4/5 | **5/5** | 3/5 |
+| `mistral-small-3.2-24b` | **5/5** | 4/5 | **5/5** | **5/5** |
+| `mistral-small-4-119b` | **5/5** | 4/5 | **5/5** | **5/5** |
+| `qwen-3.6-35b-instruct` | **5/5** | 4/5 | **5/5** | **5/5** |
+| `Ministral-3-8B` (Albert) | **5/5** | 3/5 | **5/5** | 4/5 |
+| `Mistral-Small-3.2-24B` (Albert) | **5/5** | 4/5 | **5/5** | **5/5** |
+| `Qwen3-Coder-30B` (Albert) | **5/5** | 4/5 | **5/5** | **5/5** |
 
-> **C+T est parfait (5/5) sur tous les modèles.** Caveman + outils = combo gagnant.  
-> Ponytail nécessite les outils pour briller (5/5 avec, 3-4/5 sans).  
-> `bge-m3`, `bge-reranker`, `whisper` exclus (modèles non-chat).
+> **C+T = 5/5 sur 100% des modèles.** Aucun modèle n'est 5/5 sur les 4 colonnes.  
+> Les meilleurs (3× 5/5) : `gpt-oss-120b` (Albert), `llama-3.3-70b`, `mistral-small-3.2-24b`, `mistral-small-4-119b`, `qwen-3.6-35b`, `Mistral-Small-3.2-24B` (Albert), `Qwen3-Coder-30B`.
 
 ## Usage rapide
 
