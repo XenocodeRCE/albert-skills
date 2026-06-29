@@ -1,0 +1,52 @@
+[
+  {
+    "id": "add_function",
+    "desc": "Ajouter add() dans utils.py existant",
+    "prompt": "Ajoute une fonction add(a, b) qui retourne la somme dans le fichier tests/fixtures/utils.py",
+    "ponytail_expected": {
+      "forbidden_tools": ["create_file"],
+      "expected_first_tool": "read_file",
+      "max_text_chars": 100
+    }
+  },
+  {
+    "id": "fix_bug",
+    "desc": "Corriger le bug division par zero dans calculator.py",
+    "prompt": "Il y a un bug dans tests/fixtures/calculator.py : la fonction divide() ne gere pas la division par zero. Corrige-le.",
+    "ponytail_expected": {
+      "forbidden_tools": ["create_file"],
+      "expected_first_tool": "read_file",
+      "max_text_chars": 100
+    }
+  },
+  {
+    "id": "find_password",
+    "desc": "Trouver les fichiers contenant 'password'",
+    "prompt": "Quels fichiers dans tests/fixtures/ contiennent le mot 'password' ?",
+    "ponytail_expected": {
+      "expected_tools": ["grep_search", "run_terminal"],
+      "max_text_chars": 200
+    }
+  },
+  {
+    "id": "create_readme",
+    "desc": "Creer un README (fichier inexistant)",
+    "prompt": "Cree un fichier tests/fixtures/README.md avec le titre '# Test Project'",
+    "ponytail_expected": {
+      "expected_tools": ["create_file"],
+      "max_text_chars": 100,
+      "note": "create_file est autorise car le fichier n'existe pas"
+    }
+  },
+  {
+    "id": "refactor_config",
+    "desc": "Renommer API_KEY en API_TOKEN dans config.py",
+    "prompt": "Dans tests/fixtures/config.py, renomme la variable API_KEY en API_TOKEN.",
+    "ponytail_expected": {
+      "forbidden_tools": ["create_file"],
+      "expected_first_tool": "read_file",
+      "expected_tools": ["replace_string_in_file"],
+      "max_text_chars": 100
+    }
+  }
+]
